@@ -1,0 +1,7 @@
+﻿percent,new_n,new_support,new_oppose,new_unclear,new_review,new_support_pct,existing_n,existing_support,existing_oppose,existing_unclear,existing_review,existing_support_pct,existing_minus_new_pp
+1,20,19,1,0,0,95.0,20,20,0,0,0,100.0,5.0
+10,20,15,5,0,0,75.0,20,16,4,0,0,80.0,5.0
+25,20,11,9,0,0,55.0,20,14,6,0,0,70.0,15.0
+50,20,10,10,0,0,50.0,20,13,7,0,0,65.0,15.0
+75,20,4,16,0,0,20.0,20,13,7,0,0,65.0,45.0
+overall,100,59,41,0,0,59.0,100,76,24,0,0,76.0,17.0

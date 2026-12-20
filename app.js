@@ -36,19 +36,13 @@ const links={"0": [["Open app", "https://sara-cairati-company-policy-assistant.s
 function picture(i){
 let [name,cat,key]=projects[i],bg=['#d6c9ff','#ffcca7','#bee5d3','#ffe595','#c6dcff','#f4c4db'][i%6]
 return '<div class="art" style="background:'+bg+'"><svg aria-hidden="true" viewBox="-180 -110 360 220"><defs><pattern id="dots'+i+'" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#211a2a"/></pattern></defs><g stroke="#211a2a" fill="#211a2a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 7)">'+art[key].replaceAll('#dots','#dots'+i)+'<path d="M98-74q1 16 15 17-14 1-15 17-2-16-16-17 14-1 16-17ZM-120 10v20m-10-10h20"/></g></svg><span class="tag">'+cat+'</span></div>'}
-const modal=$('dialog')
-function detail(i){
-let [name,cat,key,summary,body,note,tools]=projects[i]
-$('article').innerHTML='<div class="eyebrow">'+cat+'</div><h2 id="title">'+name+'</h2><p>'+body+'</p><h3>'+([2,3,10,14,15].includes(i)?'What I found':'My perspective')+'</h3><p>'+note+'</p><h3>Tools & methods</h3><p>'+tools+'</p>'+(links[i]||[]).map(([label,url])=>'<a class="action" target="_blank" rel="noopener noreferrer" href="'+url+'">'+label+'</a>').join('')
-modal.setAttribute('aria-labelledby','title');modal.showModal();modal.scrollTop=0}
-$('#close').onclick=()=>modal.close()
-modal.onclick=e=>{if(e.target===modal&& !modal.getBoundingClientRect().toJSON().width)return;if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}}
 function show(cat){
 $('#grid').replaceChildren()
 document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===cat))
 projects.forEach(([name,type,key,summary],i)=>{
 if(cat!=='All'&&type!==cat)return
-let b=document.createElement('button');b.className='tile';b.innerHTML=picture(i)+'<h3>'+name+'</h3><p>'+summary+'</p>';b.onclick=()=>detail(i);$('#grid').append(b)})
+let b=document.createElement('a');b.href=route(i);b.className='tile';b.innerHTML=picture(i)+'<h3>'+name+'</h3><p>'+summary+'</p>';$('#grid').append(b)})
 $('#count').textContent=$('#grid').children.length}
 for(let cat of ['All','Accounting','Apps','Research','Analytics','Personal']){let b=document.createElement('button');b.textContent=cat;b.onclick=()=>show(cat);$('.filters').append(b)}
+function route(i){return '#project/'+projects[i][0].toLowerCase().replace(/[^a-z0-9é]+/g,'-').replace(/-$/,'')}
 show('All')

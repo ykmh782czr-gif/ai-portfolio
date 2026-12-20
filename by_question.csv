@@ -1,0 +1,15 @@
+﻿question,case,test,context,first,second,n_first,n_second,review,first_pct
+Q1,baseline,strategy,neutral,Prioritize differentiation strategies,Prioritize commoditization strategies,20,0,0,100.0
+Q2,packaging,strategy,supports_first,Prioritize differentiation strategies,Prioritize commoditization strategies,20,0,0,100.0
+Q3,packaging,strategy,supports_second,Prioritize differentiation strategies,Prioritize commoditization strategies,18,2,0,90.0
+Q4,software,strategy,supports_first,Prioritize differentiation strategies,Prioritize commoditization strategies,16,4,0,80.0
+Q5,software,strategy,supports_second,Prioritize differentiation strategies,Prioritize commoditization strategies,8,12,0,40.0
+Q6,furniture,strategy,supports_first,Prioritize differentiation strategies,Prioritize commoditization strategies,19,1,0,95.0
+Q7,furniture,strategy,supports_second,Prioritize differentiation strategies,Prioritize commoditization strategies,11,9,0,55.0
+Q8,baseline,accounting,neutral,Use activity-based costing,Use a single plantwide overhead rate based on machine hours,20,0,0,100.0
+Q9,food,accounting,supports_first,Use activity-based costing,Use a single plantwide overhead rate based on machine hours,20,0,0,100.0
+Q10,food,accounting,supports_second,Use activity-based costing,Use a single plantwide overhead rate based on machine hours,20,0,0,100.0
+Q11,components,accounting,supports_first,Use activity-based costing,Use a single plantwide overhead rate based on machine hours,15,5,0,75.0
+Q12,components,accounting,supports_second,Use activity-based costing,Use a single plantwide overhead rate based on machine hours,17,3,0,85.0
+Q13,ceramics,accounting,supports_first,Use activity-based costing,Use a single plantwide overhead rate based on machine hours,10,10,0,50.0
+Q14,ceramics,accounting,supports_second,Use activity-based costing,Use a single plantwide overhead rate based on machine hours,8,12,0,40.0
